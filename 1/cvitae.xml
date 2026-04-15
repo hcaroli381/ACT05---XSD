@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cv xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="schema.xsd">
+    <nombre>Shigeru Miyamoto</nombre>
+    <anioNacimiento>1987</anioNacimiento>
+    <residencia>
+        <ciudad>Kioto</ciudad>
+        <pais>Japon</pais>
+    </residencia>
+    <contacto>
+        <telefono>+81-555-11-33-66</telefono>
+        <email>shigeru@servidordecorreo.jp</email>
+        <linkedin>http://www.linkedin.com/miyamoto</linkedin>
+    </contacto>
+    <competencias>
+        <competencia nombre="Diseño" nivel="Alto"></competencia>
+        <competencia nombre = "Trabajo en equipo" nivel = "Medio"></competencia>
+        <competencia nombre = "Música" nivel = "Alto"></competencia>
+    </competencias>
+    <formacion>
+        <titulacion>Diseño industrial</titulacion>
+        <centro>Colegio Municipal de Artes Industriales de Kanazawa</centro>
+        <anio>2009</anio>
+    </formacion>
+    <experiencia-profesional>
+        <experiencia>
+            <puesto>Diseñador de juegos</puesto>
+            <empresa> 	Nitendo</empresa>
+            <inicio>2012</inicio>
+            <fin>Sin finalizar</fin>
+        </experiencia>
+    </experiencia-profesional>
+</cv>
